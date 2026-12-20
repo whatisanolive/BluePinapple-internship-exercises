@@ -1,0 +1,45 @@
+1. * patterns - triangle, pascals trinangle, diamond
+2. GCD, LCM
+3. Prime number
+4. Decimal to all other number systems
+5. Palindrome
+6. Armstrong number
+7. Array rotation by k positions , in place + find max subarray length
+8. Aaabbc -> a3b2c1
+9. Matrix operations - transpose 
+10.Matrix multiplication
+11. Splitting string token , by (, . Etc)
+
+
+c -      1,2,3,4,5,6,7,8,9,10,
+python - 1,2,3,4,5,6,7,8,9,10,11
+js -     1,2,3,4,5,6,7,8,9,10,11
+
+
+-------------------
+
+
+
+12. Tower of hanoi
+13. Syntax errors in a  block of code of C language, limited to braces
+14. Minimum number of coins for a given amount + if the coins inventory is fixed,  validate as well . (25 paise to 10 rs coins), fix the amount of coins
+15. In C - linked list -> reverse + delete a given node in a singly linked list
+ 
+
+Python - 12, 13, 14, 15
+C -      15
+
+-------------------
+
+
+
+
+16. Todo list , insertion, deletion - json manipulation 
+17. Password generator
+18. Sudoku solver
+19. Mimic ls or dir command in console, give user options for the parameters available 
+
+
+
+Python - 16, 17
+C      - 19
