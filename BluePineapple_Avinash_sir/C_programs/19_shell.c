@@ -22,7 +22,7 @@ void run_ls(char **args) {
 
     for (int i = 1; args[i] != NULL; i++) {
         if (args[i][0] == '-') {
-            // 2. Fixed args[i][j] instead of args[i][i]
+
             for (int j = 1; args[i][j] != '\0'; j++) {
                 if (args[i][j] == 'a')      flag_a = 1;
                 else if (args[i][j] == '1') flag_1 = 1;

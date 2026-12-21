@@ -43,3 +43,5 @@ C -
 
 Python - 16, 17
 C      - 19 (shell, up and down arrows are remaining)
+
+****I've read about the extra questions given just haven't added to Sidequests yet
