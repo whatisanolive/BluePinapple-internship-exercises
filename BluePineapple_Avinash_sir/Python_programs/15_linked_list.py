@@ -44,6 +44,11 @@ class LinkedList:
         prev = None
         curr = self.head
 
+        # Can't delete the last node
+        # if curr.next is None:
+        #     curr = None
+        #     return
+
         while curr is not None:
             next_node = curr.next  
             curr.next = prev
@@ -56,7 +61,7 @@ class LinkedList:
 ll = LinkedList()
 
 ll.insert(1)
-ll.insert(2)
+ll.insert(2)        
 node = ll.insert(3)
 ll.insert(4)
 ll.insert(5)

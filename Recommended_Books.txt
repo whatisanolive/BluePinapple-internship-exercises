@@ -1,0 +1,8 @@
+Nathesh Sir:
+    - The mythical man month (50%)
+    - Software Engineering: A Practitioner's Approach by Roger pressman 
+
+Jay Sir:
+    - Improving the design of existing code by Martin Bowler
+    - Clean code by Robert Martin
+    - C++ faqs Marshan Cline

@@ -13,7 +13,7 @@ def get_todos():
 
 def save_todos(todos):
     with open(FILE, 'w')as f:
-        json.dump(todos, f)#, indent=2)
+        json.dump(todos, f)
 
 def next_id(todos):
     return max((t["id"] for t in todos), default=0) + 1
