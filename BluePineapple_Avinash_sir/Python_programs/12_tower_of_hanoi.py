@@ -11,7 +11,10 @@ def tower_of_hanoi(num_of_disks, start, end):
         moves += tower_of_hanoi(num_of_disks - 1, other, end)
     return moves
 
+# print move from which bar to which bar
 def pm(start,end):
     print(start, '->', end)
 
+
+print("total moves: ")
 print(tower_of_hanoi(3,1,3))

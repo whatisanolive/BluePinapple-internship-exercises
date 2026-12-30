@@ -1,0 +1,10 @@
+1. Measure time complexity of a function
+2. Represent trees using arrays and linkedlist and traverse through it.
+3. deduplication
+4. Sorting visualization (any algorithm) 
+5. Binary Tree Balancing
+6. Empty slot in parking lot
+7. Simulate up/down navigation of commands in terminal
+
+C - 2, 4, 5, 7
+python - 1, 3, 4, 6
